@@ -3,6 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.jvm")
 }
 
+repositories {
+    mavenCentral()
+}
+
 kotlin {
     jvmToolchain(17)
 }
