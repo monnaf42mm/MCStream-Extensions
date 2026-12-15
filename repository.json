@@ -1,0 +1,10 @@
+{
+  "id": "mcstream-community",
+  "name": "MCStream Community Extensions",
+  "description": "Community catalog for MCStream extensions.",
+  "schemaVersion": 1,
+  "catalog": "https://raw.githubusercontent.com/monnaf42mm/MCStream-Extensions/main/extensions.json",
+  "homepage": "https://github.com/monnaf42mm/MCStream-Extensions",
+  "app": "MCStream",
+  "status": "catalog-only"
+}
